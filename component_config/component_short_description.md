@@ -1,1 +1,1 @@
-Asana is a web and mobile application designed to help teams organize, track, and manage their work
+Extracts Asana projects, tasks, sections, subtasks, and stories.
